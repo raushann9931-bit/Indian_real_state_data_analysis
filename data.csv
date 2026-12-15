@@ -1,0 +1,501 @@
+Property_ID,Listing_Date,City,Locality,Property_Type,BHK,Area_SqFt,Bathrooms,Balconies,Furnishing,Status,Transaction_Type,Property_Age_Years,Parking_Spots,Price_Per_SqFt_INR,Total_Price_INR,Price_Lakhs,Days_On_Market
+PROP_1001,1/1/2024,Bengaluru,Yelahanka,Apartment,3,1506,2,1,Unfurnished,Ready to Move,Resale,0,1,13179.46,19850000,198.5,40
+PROP_1002,1/3/2024,Mumbai,Thane,Apartment,2,1048,2,1,Semi-Furnished,Ready to Move,New Booking,4,1,21160.03,22180000,221.8,33
+PROP_1003,1/5/2024,Pune,Baner,Apartment,1,522,1,1,Semi-Furnished,Ready to Move,New Booking,15,1,7933.24,4140000,41.4,60
+PROP_1004,1/7/2024,Mumbai,Andheri West,Penthouse,5,4034,5,2,Semi-Furnished,Under Construction,New Booking,0,1,23923.23,96510000,965.1,19
+PROP_1005,1/9/2024,Mumbai,Andheri West,Villa,3,2507,3,0,Semi-Furnished,Ready to Move,Resale,4,1,32334.64,81060000,810.6,35
+PROP_1006,1/11/2024,Delhi NCR,Gurgaon Sec 56,Apartment,2,1050,3,2,Semi-Furnished,Ready to Move,New Booking,0,1,9072.41,9530000,95.3,20
+PROP_1007,1/13/2024,Patna,Bailey Road,Apartment,2,1073,2,2,Unfurnished,Ready to Move,New Booking,0,2,5752.48,6170000,61.7,53
+PROP_1008,1/15/2024,Delhi NCR,Indirapuram,Apartment,3,1788,3,1,Semi-Furnished,Under Construction,New Booking,0,1,7050.71,12610000,126.1,19
+PROP_1009,1/18/2024,Pune,Viman Nagar,Villa,3,2083,3,2,Semi-Furnished,Ready to Move,New Booking,1,1,9513.9,19820000,198.2,24
+PROP_1010,1/20/2024,Bengaluru,Electronic City,Apartment,1,604,1,3,Unfurnished,Ready to Move,Resale,19,1,9908.84,5980000,59.8,61
+PROP_1011,1/22/2024,Delhi NCR,Rohini,Apartment,3,1544,4,1,Unfurnished,Ready to Move,Resale,5,0,8666.83,13380000,133.8,12
+PROP_1012,1/24/2024,Mumbai,Andheri West,Apartment,2,1108,3,2,,Ready to Move,Resale,5,1,17145.54,19000000,190,42
+PROP_1013,1/26/2024,Kolkata,Behala,Builder Floor,3,1614,3,3,Fully Furnished,Under Construction,New Booking,0,1,5292.75,8540000,85.4,45
+PROP_1014,1/28/2024,Mumbai,Powai,Penthouse,4,3369,4,1,Semi-Furnished,Under Construction,New Booking,0,1,27893.26,93970000,939.7,31
+PROP_1015,1/30/2024,Bengaluru,Indiranagar,Villa,4,2938,4,1,Fully Furnished,Ready to Move,Resale,4,1,11493.04,33770000,337.7,151
+PROP_1016,2/1/2024,Mumbai,Malad,Apartment,2,1111,2,0,Fully Furnished,Ready to Move,New Booking,9,1,23129.13,25700000,257,48
+PROP_1017,2/4/2024,Hyderabad,Kukatpally,Builder Floor,2,1356,2,1,Semi-Furnished,Under Construction,New Booking,0,1,7399.69,10030000,100.3,22
+PROP_1018,2/6/2024,Kolkata,Salt Lake,Apartment,2,1118,2,2,Unfurnished,Ready to Move,Resale,1,1,6865.31,7680000,76.8,14
+PROP_1019,2/8/2024,Mumbai,Thane,Villa,4,3238,5,1,Semi-Furnished,Ready to Move,Resale,0,1,32173.05,104180000,1041.8,10
+PROP_1020,2/10/2024,Mumbai,Thane,Apartment,2,1142,2,1,,Ready to Move,Resale,2,2,23598.79,26950000,269.5,15
+PROP_1021,2/12/2024,Mumbai,Malad,Penthouse,4,3178,4,2,Unfurnished,Ready to Move,New Booking,2,1,25708.59,81700000,817,12
+PROP_1022,2/14/2024,Mumbai,Malad,Apartment,4,2158,4,2,Semi-Furnished,Ready to Move,New Booking,1,1,25418.36,54850000,548.5,62
+PROP_1023,2/16/2024,Mumbai,Malad,Apartment,2,860,2,2,Unfurnished,Ready to Move,Resale,,2,18148.56,15610000,156.1,20
+PROP_1024,2/19/2024,Hyderabad,Gachibowli,Builder Floor,3,1869,4,2,Semi-Furnished,Ready to Move,Resale,7,1,8312.87,15540000,155.4,72
+PROP_1025,2/21/2024,Bengaluru,Hebbal,Apartment,1,583,1,1,Fully Furnished,Ready to Move,Resale,1,0,9868.03,5750000,57.5,68
+PROP_1026,2/23/2024,Delhi NCR,Rohini,Penthouse,4,3490,4,2,Semi-Furnished,Under Construction,New Booking,0,0,11580.95,40420000,404.2,13
+PROP_1027,2/25/2024,Hyderabad,Kukatpally,Apartment,3,1601,4,2,Fully Furnished,Ready to Move,Resale,2,0,8858.41,14180000,141.8,48
+PROP_1028,2/27/2024,Hyderabad,Miyapur,Apartment,3,1634,3,1,Fully Furnished,Under Construction,New Booking,0,0,8651.59,14140000,141.4,96
+PROP_1029,2/29/2024,Kolkata,New Town,Villa,4,2891,5,2,Unfurnished,Ready to Move,Resale,2,1,7794.25,22530000,225.3,24
+PROP_1030,3/2/2024,Hyderabad,Kondapur,Apartment,2,1074,2,1,Semi-Furnished,Ready to Move,Resale,,2,8779.49,9430000,94.3,74
+PROP_1031,3/4/2024,Pune,Baner,Apartment,3,1676,2,2,Fully Furnished,Ready to Move,Resale,5,1,8664.98,14520000,145.2,77
+PROP_1032,3/7/2024,Mumbai,Thane,Penthouse,3,2763,3,1,Unfurnished,Ready to Move,Resale,2,1,24410.7,67450000,674.5,15
+PROP_1033,3/9/2024,Pune,Hinjewadi,Apartment,2,918,1,0,Fully Furnished,Ready to Move,Resale,11,0,9053.84,8310000,83.1,43
+PROP_1034,3/11/2024,Pune,Hinjewadi,Apartment,4,2324,4,2,Semi-Furnished,Under Construction,New Booking,0,1,8378.09,19470000,194.7,29
+PROP_1035,3/13/2024,Delhi NCR,Gurgaon Sec 56,Apartment,3,1612,2,3,Semi-Furnished,Ready to Move,Resale,4,1,6829.76,11010000,110.1,48
+PROP_1036,3/15/2024,Delhi NCR,Gurgaon Sec 56,Apartment,3,1560,4,0,Semi-Furnished,Ready to Move,Resale,2,1,10708.5,16710000,167.1,54
+PROP_1037,3/17/2024,Hyderabad,Madhapur,Apartment,2,958,3,1,Semi-Furnished,Under Construction,New Booking,0,1,5414.1,5190000,51.9,69
+PROP_1038,3/19/2024,Mumbai,Andheri West,Apartment,2,1139,2,3,Semi-Furnished,Ready to Move,Resale,1,0,19895.08,22660000,226.6,53
+PROP_1039,3/22/2024,Patna,Kankarbagh,Apartment,4,2036,5,1,Unfurnished,Ready to Move,Resale,3,1,5731.91,11670000,116.7,16
+PROP_1040,3/24/2024,Pune,Kothrud,Builder Floor,2,1025,2,2,Semi-Furnished,Ready to Move,New Booking,,1,6476.42,6640000,66.4,83
+PROP_1041,3/26/2024,Delhi NCR,Gurgaon Sec 56,Apartment,3,1653,3,1,Semi-Furnished,Ready to Move,New Booking,1,1,10545.57,17430000,174.3,26
+PROP_1042,3/28/2024,Patna,Danapur,Apartment,2,970,2,1,Semi-Furnished,Under Construction,New Booking,0,1,6608.12,6410000,64.1,111
+PROP_1043,3/30/2024,Bengaluru,Hebbal,Apartment,2,932,1,1,Unfurnished,Ready to Move,New Booking,1,1,10730.8,10000000,100,59
+PROP_1044,4/1/2024,Bengaluru,Hebbal,Builder Floor,2,1198,2,2,Semi-Furnished,Ready to Move,Resale,8,1,10367.55,12420000,124.2,57
+PROP_1045,4/3/2024,Delhi NCR,Rohini,Apartment,4,2102,4,2,Semi-Furnished,Ready to Move,Resale,,1,8267.57,17380000,173.8,46
+PROP_1046,4/5/2024,Mumbai,Andheri West,Apartment,2,887,3,2,Fully Furnished,Ready to Move,Resale,12,1,19412.62,17220000,172.2,42
+PROP_1047,4/8/2024,Delhi NCR,Gurgaon Sec 56,Villa,3,2211,3,1,Fully Furnished,Ready to Move,Resale,2,2,13909.29,30750000,307.5,30
+PROP_1048,4/10/2024,Bengaluru,Indiranagar,Apartment,2,1339,2,1,Semi-Furnished,Ready to Move,New Booking,3,1,7726.12,10350000,103.5,77
+PROP_1049,4/12/2024,Mumbai,Malad,Apartment,3,1544,3,3,Semi-Furnished,Ready to Move,Resale,0,1,23837.48,36810000,368.1,104
+PROP_1050,4/14/2024,Mumbai,Malad,Apartment,3,1617,3,1,Unfurnished,Under Construction,New Booking,0,1,18770.08,30350000,303.5,84
+PROP_1051,4/16/2024,Bengaluru,Yelahanka,Builder Floor,4,2551,4,1,Semi-Furnished,Ready to Move,Resale,10,0,9159.21,23370000,233.7,30
+PROP_1052,4/18/2024,Hyderabad,Kukatpally,Apartment,3,1676,3,2,Semi-Furnished,Ready to Move,Resale,12,2,7894.76,13230000,132.3,20
+PROP_1053,4/20/2024,Delhi NCR,Dwarka,Apartment,2,1084,2,2,Semi-Furnished,Under Construction,New Booking,0,1,9470.27,10270000,102.7,81
+PROP_1054,4/23/2024,Pune,Wakad,Builder Floor,3,1990,3,1,Semi-Furnished,Ready to Move,New Booking,3,1,7292.56,14510000,145.1,34
+PROP_1055,4/25/2024,Hyderabad,Kukatpally,Apartment,2,1183,3,1,Semi-Furnished,Under Construction,New Booking,0,1,7123.37,8430000,84.3,21
+PROP_1056,4/27/2024,Bengaluru,Indiranagar,Apartment,3,1581,2,1,Semi-Furnished,Ready to Move,Resale,2,1,9370.66,14820000,148.2,7
+PROP_1057,4/29/2024,Mumbai,Andheri West,Apartment,1,450,1,1,Fully Furnished,Ready to Move,Resale,17,2,21108.51,9500000,95,70
+PROP_1058,5/1/2024,Bengaluru,Indiranagar,Apartment,2,1197,3,2,Semi-Furnished,Under Construction,New Booking,0,2,7092.81,8490000,84.9,79
+PROP_1059,5/3/2024,Kolkata,Behala,Apartment,2,1150,1,2,Semi-Furnished,Under Construction,New Booking,0,0,6549.18,7530000,75.3,65
+PROP_1060,5/5/2024,Patna,Saguna More,Apartment,2,1257,2,2,Semi-Furnished,Ready to Move,New Booking,1,2,4151.69,5220000,52.2,28
+PROP_1061,5/7/2024,Pune,Hinjewadi,Apartment,2,1147,2,2,Semi-Furnished,Ready to Move,Resale,2,0,8755.09,10040000,100.4,57
+PROP_1062,5/10/2024,Delhi NCR,Rohini,Builder Floor,3,1777,3,2,Unfurnished,Ready to Move,New Booking,1,1,7951.54,14130000,141.3,60
+PROP_1063,5/12/2024,Hyderabad,Gachibowli,Apartment,2,940,2,0,Unfurnished,Under Construction,New Booking,0,0,5886.34,5530000,55.3,55
+PROP_1064,5/14/2024,Bengaluru,Hebbal,Villa,3,2012,3,3,Semi-Furnished,Ready to Move,New Booking,1,1,17512.48,35240000,352.4,39
+PROP_1065,5/16/2024,Bengaluru,Electronic City,Apartment,2,1020,2,1,Semi-Furnished,Ready to Move,Resale,0,0,11907.88,12150000,121.5,27
+PROP_1066,5/18/2024,Delhi NCR,Dwarka,Apartment,2,1227,2,2,Semi-Furnished,Ready to Move,Resale,1,1,9372.94,11500000,115,51
+PROP_1067,5/20/2024,Hyderabad,Madhapur,Apartment,1,574,1,1,Unfurnished,Ready to Move,Resale,6,0,9022.6,5180000,51.8,5
+PROP_1068,5/22/2024,Hyderabad,Kondapur,Apartment,2,1109,2,1,Semi-Furnished,Under Construction,New Booking,0,1,8985.58,9970000,99.7,78
+PROP_1069,5/24/2024,Pune,Baner,Apartment,1,650,2,0,Fully Furnished,Ready to Move,Resale,7,2,10064.86,6540000,65.4,25
+PROP_1070,5/27/2024,Pune,Hinjewadi,Apartment,2,1003,2,2,Semi-Furnished,Ready to Move,Resale,1,2,8194.97,8220000,82.2,58
+PROP_1071,5/29/2024,Patna,Bailey Road,Apartment,2,1293,1,3,Semi-Furnished,Ready to Move,Resale,18,2,5466.99,7070000,70.7,45
+PROP_1072,5/31/2024,Delhi NCR,Indirapuram,Apartment,4,2340,4,1,Unfurnished,Ready to Move,New Booking,6,1,10562.69,24720000,247.2,85
+PROP_1073,6/2/2024,Mumbai,Powai,Apartment,2,1031,2,2,Semi-Furnished,Ready to Move,Resale,1,0,24853.71,25620000,256.2,48
+PROP_1074,6/4/2024,Hyderabad,Kondapur,Apartment,2,1105,3,1,Fully Furnished,Under Construction,New Booking,0,0,7469.15,8250000,82.5,41
+PROP_1075,6/6/2024,Hyderabad,Madhapur,Apartment,3,1773,3,2,Fully Furnished,Ready to Move,New Booking,0,1,9075.45,16090000,160.9,26
+PROP_1076,6/8/2024,Patna,Saguna More,Builder Floor,2,1174,2,2,Unfurnished,Under Construction,New Booking,0,2,5314.44,6240000,62.4,34
+PROP_1077,6/11/2024,Hyderabad,Gachibowli,Apartment,1,550,1,0,Fully Furnished,Ready to Move,New Booking,0,1,8206.24,4510000,45.1,73
+PROP_1078,6/13/2024,Delhi NCR,Indirapuram,Apartment,3,1740,3,0,Unfurnished,Under Construction,New Booking,0,2,9745.55,16960000,169.6,27
+PROP_1079,6/15/2024,Hyderabad,Kukatpally,Apartment,1,779,1,1,Semi-Furnished,Ready to Move,New Booking,1,2,6359.83,4950000,49.5,6
+PROP_1080,6/17/2024,Delhi NCR,Rohini,Apartment,3,1563,2,3,Fully Furnished,Ready to Move,Resale,10,2,10022.67,15670000,156.7,9
+PROP_1081,6/19/2024,Delhi NCR,Noida Sec 62,Apartment,1,481,1,1,Fully Furnished,Ready to Move,Resale,0,2,10859.7,5220000,52.2,60
+PROP_1082,6/21/2024,Delhi NCR,Gurgaon Sec 56,Villa,3,2209,2,2,Semi-Furnished,Ready to Move,Resale,1,1,8973.38,19820000,198.2,15
+PROP_1083,6/23/2024,Pune,Viman Nagar,Apartment,2,1238,2,1,Fully Furnished,Under Construction,New Booking,0,1,8912.04,11030000,110.3,52
+PROP_1084,6/25/2024,Mumbai,Thane,Penthouse,3,2880,3,2,Unfurnished,Ready to Move,Resale,0,1,28086.45,80890000,808.9,20
+PROP_1085,6/28/2024,Hyderabad,Madhapur,Builder Floor,2,1157,2,3,Unfurnished,Under Construction,New Booking,0,1,9160.33,10600000,106,90
+PROP_1086,6/30/2024,Kolkata,Salt Lake,Apartment,3,1609,3,2,Semi-Furnished,Under Construction,New Booking,0,1,8498.94,13670000,136.7,97
+PROP_1087,7/2/2024,Hyderabad,Gachibowli,Builder Floor,2,1130,3,1,Unfurnished,Under Construction,New Booking,0,1,10835.64,12240000,122.4,37
+PROP_1088,7/4/2024,Bengaluru,Whitefield,Apartment,1,450,1,1,Fully Furnished,Ready to Move,Resale,2,2,10029,4510000,45.1,84
+PROP_1089,7/6/2024,Pune,Wakad,Builder Floor,3,1913,3,2,Semi-Furnished,Under Construction,New Booking,0,2,6125.02,11720000,117.2,27
+PROP_1090,7/8/2024,Patna,Danapur,Apartment,2,1041,2,1,Semi-Furnished,Ready to Move,New Booking,3,1,6059.66,6310000,63.1,37
+PROP_1091,7/10/2024,Pune,Hinjewadi,Villa,3,2066,3,1,Semi-Furnished,Under Construction,New Booking,0,0,12445.17,25710000,257.1,90
+PROP_1092,7/13/2024,Bengaluru,Indiranagar,Builder Floor,3,1711,3,1,Semi-Furnished,Ready to Move,Resale,1,1,7277.51,12450000,124.5,85
+PROP_1093,7/15/2024,Pune,Hinjewadi,Builder Floor,4,2159,4,3,Unfurnished,Ready to Move,New Booking,0,1,8029.17,17330000,173.3,19
+PROP_1094,7/17/2024,Bengaluru,Whitefield,Apartment,3,1592,3,0,Unfurnished,Under Construction,New Booking,0,1,6001.45,9550000,95.5,43
+PROP_1095,7/19/2024,Pune,Viman Nagar,Apartment,4,1999,4,1,Unfurnished,Under Construction,New Booking,0,1,8742.08,17480000,174.8,16
+PROP_1096,7/21/2024,Bengaluru,Electronic City,Apartment,3,1694,2,2,Fully Furnished,Ready to Move,Resale,7,1,11145.79,18880000,188.8,9
+PROP_1097,7/23/2024,Hyderabad,Gachibowli,Builder Floor,4,2541,4,0,Unfurnished,Ready to Move,Resale,6,2,8510.75,21630000,216.3,36
+PROP_1098,7/25/2024,Bengaluru,Yelahanka,Builder Floor,2,1174,2,1,Semi-Furnished,Ready to Move,New Booking,2,1,10231.87,12010000,120.1,15
+PROP_1099,7/27/2024,Hyderabad,Madhapur,Villa,4,2849,4,3,Fully Furnished,Under Construction,New Booking,0,2,7603.09,21660000,216.6,44
+PROP_1100,7/30/2024,Bengaluru,Electronic City,Villa,4,2932,5,0,Fully Furnished,Ready to Move,New Booking,0,1,15920.14,46680000,466.8,29
+PROP_1101,8/1/2024,Pune,Kothrud,Builder Floor,3,1735,3,0,Semi-Furnished,Ready to Move,Resale,7,1,7388.94,12820000,128.2,53
+PROP_1102,8/3/2024,Delhi NCR,Rohini,Apartment,4,2367,4,0,Semi-Furnished,Under Construction,New Booking,0,1,8740.36,20690000,206.9,41
+PROP_1103,8/5/2024,Bengaluru,Electronic City,Apartment,2,1104,3,2,Semi-Furnished,Ready to Move,New Booking,5,2,11495.98,12690000,126.9,55
+PROP_1104,8/7/2024,Mumbai,Bandra,Apartment,2,1090,2,1,Unfurnished,Ready to Move,New Booking,4,1,26027.76,28370000,283.7,28
+PROP_1105,8/9/2024,Bengaluru,Yelahanka,Villa,4,3040,4,2,Unfurnished,Ready to Move,Resale,4,1,12078.92,36720000,367.2,46
+PROP_1106,8/11/2024,Hyderabad,Kukatpally,Apartment,2,1022,1,2,Unfurnished,Under Construction,New Booking,0,1,6123.07,6260000,62.6,70
+PROP_1107,8/14/2024,Pune,Viman Nagar,Apartment,2,1113,1,1,Semi-Furnished,Under Construction,New Booking,0,1,9168.72,10200000,102,10
+PROP_1108,8/16/2024,Kolkata,Behala,Villa,3,2021,3,2,Unfurnished,Ready to Move,Resale,11,1,7095.09,14340000,143.4,18
+PROP_1109,8/18/2024,Patna,Danapur,Apartment,3,1612,2,1,Semi-Furnished,Under Construction,New Booking,0,1,4403.6,7100000,71,40
+PROP_1110,8/20/2024,Mumbai,Bandra,Apartment,2,953,2,2,Unfurnished,Under Construction,New Booking,0,2,19628.35,18710000,187.1,52
+PROP_1111,8/22/2024,Hyderabad,Kukatpally,Apartment,4,2136,3,2,Semi-Furnished,Under Construction,New Booking,0,2,8465.08,18080000,180.8,56
+PROP_1112,8/24/2024,Mumbai,Malad,Apartment,2,1185,2,1,Unfurnished,Ready to Move,New Booking,10,2,21635.26,25640000,256.4,47
+PROP_1113,8/26/2024,Hyderabad,Madhapur,Apartment,1,536,1,3,Semi-Furnished,Under Construction,New Booking,0,1,7875.44,4220000,42.2,8
+PROP_1114,8/28/2024,Mumbai,Malad,Apartment,3,1492,3,1,Unfurnished,Ready to Move,Resale,4,1,17119.47,25540000,255.4,16
+PROP_1115,8/31/2024,Delhi NCR,Gurgaon Sec 56,Apartment,3,1618,3,2,Unfurnished,Ready to Move,New Booking,0,1,9555.02,15460000,154.6,60
+PROP_1116,9/2/2024,Pune,Viman Nagar,Apartment,2,941,2,3,Unfurnished,Ready to Move,New Booking,7,1,7644.55,7190000,71.9,20
+PROP_1117,9/4/2024,Bengaluru,Electronic City,Apartment,4,2269,5,3,Semi-Furnished,Ready to Move,Resale,2,2,10166.21,23070000,230.7,21
+PROP_1118,9/6/2024,Bengaluru,Hebbal,Villa,5,4002,5,3,Unfurnished,Ready to Move,Resale,12,2,11531.02,46150000,461.5,35
+PROP_1119,9/8/2024,Bengaluru,Yelahanka,Builder Floor,3,1743,3,1,Unfurnished,Under Construction,New Booking,0,1,9457.09,16480000,164.8,46
+PROP_1120,9/10/2024,Mumbai,Powai,Villa,5,3141,5,3,Fully Furnished,Under Construction,New Booking,0,1,30346.69,95320000,953.2,18
+PROP_1121,9/12/2024,Delhi NCR,Noida Sec 62,Apartment,1,450,2,1,Semi-Furnished,Ready to Move,New Booking,1,0,11042.19,4970000,49.7,55
+PROP_1122,9/15/2024,Pune,Wakad,Apartment,1,450,1,3,Semi-Furnished,Ready to Move,New Booking,0,0,8431.76,3790000,37.9,22
+PROP_1123,9/17/2024,Hyderabad,Madhapur,Apartment,4,2224,4,1,Unfurnished,Under Construction,New Booking,0,1,8468.03,18830000,188.3,27
+PROP_1124,9/19/2024,Delhi NCR,Dwarka,Apartment,3,1694,3,0,Unfurnished,Under Construction,New Booking,0,1,10538.88,17850000,178.5,99
+PROP_1125,9/21/2024,Hyderabad,Kukatpally,Builder Floor,2,1245,2,2,Semi-Furnished,Ready to Move,Resale,3,1,10165.31,12660000,126.6,57
+PROP_1126,9/23/2024,Hyderabad,Miyapur,Apartment,2,1074,3,1,Semi-Furnished,Under Construction,New Booking,0,1,6804.89,7310000,73.1,28
+PROP_1127,9/25/2024,Hyderabad,Madhapur,Villa,3,1972,3,1,Fully Furnished,Ready to Move,New Booking,0,1,9272.82,18290000,182.9,7
+PROP_1128,9/27/2024,Patna,Kankarbagh,Apartment,3,1600,3,3,Semi-Furnished,Under Construction,New Booking,0,0,4450.15,7120000,71.2,60
+PROP_1129,9/29/2024,Pune,Wakad,Apartment,1,450,1,2,Unfurnished,Ready to Move,Resale,18,1,7096.41,3190000,31.9,81
+PROP_1130,10/2/2024,Mumbai,Andheri West,Apartment,1,607,1,3,Fully Furnished,Ready to Move,New Booking,4,1,19558.96,11870000,118.7,34
+PROP_1131,10/4/2024,Bengaluru,Whitefield,Penthouse,3,2208,3,3,Unfurnished,Ready to Move,Resale,3,1,10838.02,23930000,239.3,15
+PROP_1132,10/6/2024,Pune,Viman Nagar,Apartment,2,1096,2,2,Semi-Furnished,Ready to Move,Resale,0,1,10781.9,11820000,118.2,49
+PROP_1133,10/8/2024,Mumbai,Thane,Apartment,2,1114,2,3,Semi-Furnished,Ready to Move,Resale,1,1,27596.25,30740000,307.4,113
+PROP_1134,10/10/2024,Bengaluru,Indiranagar,Apartment,3,1658,4,0,Semi-Furnished,Ready to Move,Resale,17,1,9656.8,16010000,160.1,18
+PROP_1135,10/12/2024,Pune,Hinjewadi,Builder Floor,4,2485,4,0,Semi-Furnished,Ready to Move,New Booking,5,1,9418.23,23400000,234,6
+PROP_1136,10/14/2024,Pune,Wakad,Apartment,2,948,3,2,Semi-Furnished,Ready to Move,New Booking,4,1,8173.32,7750000,77.5,40
+PROP_1137,10/16/2024,Pune,Kothrud,Villa,3,2067,3,1,Unfurnished,Under Construction,New Booking,0,1,9977.16,20620000,206.2,34
+PROP_1138,10/19/2024,Patna,Kankarbagh,Builder Floor,3,1855,3,0,Unfurnished,Ready to Move,New Booking,7,1,6382.01,11840000,118.4,6
+PROP_1139,10/21/2024,Pune,Kothrud,Apartment,2,975,2,2,Semi-Furnished,Ready to Move,Resale,2,2,6848.65,6680000,66.8,42
+PROP_1140,10/23/2024,Delhi NCR,Gurgaon Sec 56,Apartment,3,1653,3,0,,Under Construction,New Booking,0,2,7138.51,11800000,118,69
+PROP_1141,10/25/2024,Patna,Bailey Road,Builder Floor,3,1705,4,1,Fully Furnished,Ready to Move,Resale,0,2,4934.82,8410000,84.1,34
+PROP_1142,10/27/2024,Hyderabad,Gachibowli,Apartment,3,1587,4,1,Unfurnished,Under Construction,New Booking,0,0,6085.64,9660000,96.6,47
+PROP_1143,10/29/2024,Bengaluru,Indiranagar,Builder Floor,3,1909,3,1,Unfurnished,Ready to Move,New Booking,10,1,9792.81,18690000,186.9,17
+PROP_1144,10/31/2024,Hyderabad,Gachibowli,Builder Floor,3,1805,2,2,Unfurnished,Ready to Move,New Booking,0,2,8035.11,14500000,145,56
+PROP_1145,11/3/2024,Hyderabad,Kukatpally,Builder Floor,2,1128,2,0,Semi-Furnished,Ready to Move,Resale,10,1,7853.76,8860000,88.6,61
+PROP_1146,11/5/2024,Mumbai,Powai,Apartment,2,1232,2,1,Fully Furnished,Ready to Move,New Booking,0,1,24951.17,30740000,307.4,34
+PROP_1147,11/7/2024,Bengaluru,Indiranagar,Builder Floor,3,1863,4,3,Semi-Furnished,Ready to Move,Resale,3,1,7889.89,14700000,147,33
+PROP_1148,11/9/2024,Mumbai,Andheri West,Apartment,1,450,1,1,Unfurnished,Under Construction,New Booking,0,0,21022.32,9460000,94.6,68
+PROP_1149,11/11/2024,Mumbai,Malad,Builder Floor,2,1456,2,1,Semi-Furnished,Ready to Move,Resale,1,1,29987.03,43660000,436.6,37
+PROP_1150,11/13/2024,Mumbai,Powai,Builder Floor,4,2497,4,1,Semi-Furnished,Under Construction,New Booking,0,1,32103.62,80160000,801.6,36
+PROP_1151,11/15/2024,Hyderabad,Kukatpally,Villa,4,3238,4,1,Unfurnished,Under Construction,New Booking,0,2,7920.24,25650000,256.5,21
+PROP_1152,11/17/2024,Kolkata,New Town,Apartment,1,646,1,1,Semi-Furnished,Ready to Move,Resale,2,1,6646.43,4290000,42.9,136
+PROP_1153,11/20/2024,Patna,Bailey Road,Apartment,1,465,1,1,,Ready to Move,Resale,1,2,5261.63,2450000,24.5,35
+PROP_1154,11/22/2024,Mumbai,Powai,Builder Floor,3,1790,4,1,Semi-Furnished,Under Construction,New Booking,0,2,20854.17,37330000,373.3,17
+PROP_1155,11/24/2024,Bengaluru,Electronic City,Penthouse,5,4167,4,2,Unfurnished,Ready to Move,New Booking,4,1,11305.58,47110000,471.1,21
+PROP_1156,11/26/2024,Bengaluru,Indiranagar,Apartment,2,1075,2,2,Semi-Furnished,Ready to Move,Resale,9,1,10865.91,11680000,116.8,18
+PROP_1157,11/28/2024,Mumbai,Powai,Villa,3,2251,4,0,Semi-Furnished,Ready to Move,New Booking,2,1,40425.97,91000000,910,29
+PROP_1158,11/30/2024,Mumbai,Andheri West,Apartment,2,1225,2,0,Semi-Furnished,Under Construction,New Booking,0,1,21728.92,26620000,266.2,27
+PROP_1159,12/2/2024,Hyderabad,Gachibowli,Apartment,2,940,2,1,Semi-Furnished,Ready to Move,Resale,2,1,6722.34,6320000,63.2,34
+PROP_1160,12/5/2024,Bengaluru,Hebbal,Apartment,2,1252,2,1,Fully Furnished,Ready to Move,Resale,3,1,9908.76,12410000,124.1,40
+PROP_1161,12/7/2024,Mumbai,Powai,Apartment,2,1150,1,2,Semi-Furnished,Ready to Move,Resale,0,2,26535.54,30520000,305.2,32
+PROP_1162,12/9/2024,Delhi NCR,Dwarka,Apartment,3,1647,3,1,Unfurnished,Under Construction,New Booking,0,1,9006.49,14830000,148.3,54
+PROP_1163,12/11/2024,Pune,Baner,Apartment,3,1751,3,1,Semi-Furnished,Under Construction,New Booking,0,1,7476.95,13090000,130.9,55
+PROP_1164,12/13/2024,Delhi NCR,Noida Sec 62,Apartment,2,952,2,0,Semi-Furnished,Ready to Move,New Booking,14,2,8856.52,8430000,84.3,46
+PROP_1165,12/15/2024,Mumbai,Powai,Apartment,1,762,1,1,Unfurnished,Under Construction,New Booking,0,2,18999.1,14480000,144.8,40
+PROP_1166,12/17/2024,Pune,Wakad,Apartment,2,882,2,3,Semi-Furnished,Under Construction,New Booking,0,2,10468.2,9230000,92.3,6
+PROP_1167,12/19/2024,Hyderabad,Miyapur,Apartment,4,1994,3,0,Semi-Furnished,Ready to Move,New Booking,1,1,9005.21,17960000,179.6,22
+PROP_1168,12/22/2024,Patna,Kankarbagh,Builder Floor,3,2013,4,1,Semi-Furnished,Ready to Move,Resale,20,1,5705.86,11490000,114.9,77
+PROP_1169,12/24/2024,Mumbai,Malad,Builder Floor,4,2184,5,2,Unfurnished,Ready to Move,Resale,1,1,30165.95,65880000,658.8,62
+PROP_1170,12/26/2024,Hyderabad,Miyapur,Penthouse,4,3107,4,2,Semi-Furnished,Ready to Move,New Booking,2,1,9508.3,29540000,295.4,23
+PROP_1171,12/28/2024,Patna,Kankarbagh,Apartment,2,987,3,2,Unfurnished,Ready to Move,New Booking,2,1,5854.61,5780000,57.8,22
+PROP_1172,12/30/2024,Pune,Baner,Apartment,1,450,1,2,Fully Furnished,Ready to Move,Resale,0,1,10066,4530000,45.3,39
+PROP_1173,1/1/2025,Mumbai,Bandra,Villa,3,1807,3,1,Unfurnished,Under Construction,New Booking,0,1,30402.98,54940000,549.4,45
+PROP_1174,1/3/2025,Pune,Viman Nagar,Builder Floor,2,1227,3,2,Fully Furnished,Under Construction,New Booking,0,1,7224.83,8860000,88.6,56
+PROP_1175,1/6/2025,Mumbai,Bandra,Apartment,4,2179,5,2,Unfurnished,Ready to Move,Resale,0,1,24424.51,53220000,532.2,23
+PROP_1176,1/8/2025,Bengaluru,Hebbal,Villa,4,2965,5,2,Semi-Furnished,Ready to Move,New Booking,,1,11612.8,34430000,344.3,78
+PROP_1177,1/10/2025,Bengaluru,Whitefield,Builder Floor,3,1751,3,2,Semi-Furnished,Ready to Move,New Booking,12,0,9572.64,16760000,167.6,32
+PROP_1178,1/12/2025,Hyderabad,Miyapur,Apartment,2,890,3,0,Semi-Furnished,Ready to Move,New Booking,0,1,8336.21,7420000,74.2,5
+PROP_1179,1/14/2025,Hyderabad,Miyapur,Apartment,4,2177,4,2,Unfurnished,Under Construction,New Booking,0,1,7993.29,17400000,174,40
+PROP_1180,1/16/2025,Mumbai,Powai,Apartment,2,1068,2,1,Semi-Furnished,Ready to Move,Resale,3,1,18918.17,20200000,202,56
+PROP_1181,1/18/2025,Hyderabad,Kondapur,Builder Floor,3,2098,3,1,Unfurnished,Under Construction,New Booking,0,1,7668.9,16090000,160.9,57
+PROP_1182,1/20/2025,Mumbai,Thane,Apartment,4,2202,5,0,Semi-Furnished,Ready to Move,New Booking,0,1,24855.35,54730000,547.3,50
+PROP_1183,1/23/2025,Delhi NCR,Indirapuram,Apartment,3,1819,3,1,Fully Furnished,Ready to Move,Resale,9,1,7622.31,13860000,138.6,36
+PROP_1184,1/25/2025,Pune,Viman Nagar,Builder Floor,4,2498,4,2,Unfurnished,Ready to Move,Resale,8,1,7878.17,19680000,196.8,47
+PROP_1185,1/27/2025,Kolkata,Salt Lake,Builder Floor,2,1303,3,1,Fully Furnished,Under Construction,New Booking,0,1,6647.48,8660000,86.6,48
+PROP_1186,1/29/2025,Pune,Kothrud,Apartment,2,1164,2,2,Semi-Furnished,Under Construction,New Booking,0,2,9036.02,10520000,105.2,71
+PROP_1187,1/31/2025,Bengaluru,Whitefield,Apartment,3,1611,4,2,Fully Furnished,Ready to Move,Resale,6,1,12587.72,20280000,202.8,45
+PROP_1188,2/2/2025,Delhi NCR,Noida Sec 62,Apartment,3,1548,3,3,Unfurnished,Under Construction,New Booking,0,1,7456.94,11540000,115.4,180
+PROP_1189,2/4/2025,Hyderabad,Kukatpally,Villa,5,3384,6,2,Semi-Furnished,Under Construction,New Booking,0,1,6703.87,22690000,226.9,66
+PROP_1190,2/6/2025,Bengaluru,Electronic City,Builder Floor,4,2279,5,1,Semi-Furnished,Ready to Move,New Booking,5,1,11073.59,25240000,252.4,9
+PROP_1191,2/9/2025,Mumbai,Bandra,Builder Floor,3,1685,3,1,Semi-Furnished,Ready to Move,Resale,0,1,22704.25,38260000,382.6,51
+PROP_1192,2/11/2025,Mumbai,Powai,Apartment,2,1152,2,2,Semi-Furnished,Ready to Move,New Booking,9,1,23646.29,27240000,272.4,27
+PROP_1193,2/13/2025,Mumbai,Andheri West,Apartment,2,900,2,0,Fully Furnished,Ready to Move,New Booking,1,1,29809.62,26830000,268.3,63
+PROP_1194,2/15/2025,Pune,Wakad,Builder Floor,4,2271,3,1,Fully Furnished,Ready to Move,New Booking,6,1,7388.47,16780000,167.8,31
+PROP_1195,2/17/2025,Delhi NCR,Gurgaon Sec 56,Apartment,2,975,2,2,Semi-Furnished,Ready to Move,Resale,4,0,10948.25,10670000,106.7,48
+PROP_1196,2/19/2025,Mumbai,Andheri West,Builder Floor,4,2562,4,3,Semi-Furnished,Under Construction,New Booking,0,2,26296.67,67370000,673.7,64
+PROP_1197,2/21/2025,Bengaluru,Hebbal,Penthouse,5,3876,5,2,Semi-Furnished,Under Construction,New Booking,0,1,10079.76,39070000,390.7,31
+PROP_1198,2/24/2025,Delhi NCR,Noida Sec 62,Apartment,3,1680,3,2,Unfurnished,Ready to Move,Resale,5,1,8152.57,13700000,137,5
+PROP_1199,2/26/2025,Pune,Viman Nagar,Penthouse,4,3469,5,1,Fully Furnished,Under Construction,New Booking,0,1,8129.43,28200000,282,70
+PROP_1200,2/28/2025,Pune,Kothrud,Builder Floor,4,2198,4,1,Unfurnished,Ready to Move,New Booking,2,2,8883.46,19530000,195.3,70
+PROP_1201,3/2/2025,Bengaluru,Whitefield,Apartment,2,1077,2,1,Unfurnished,Ready to Move,Resale,4,1,7938.81,8550000,85.5,54
+PROP_1202,3/4/2025,Delhi NCR,Indirapuram,Apartment,2,1141,1,2,Unfurnished,Under Construction,New Booking,0,0,8437.97,9630000,96.3,89
+PROP_1203,3/6/2025,Pune,Kothrud,Apartment,1,476,1,2,Semi-Furnished,Ready to Move,Resale,,0,6722.34,3200000,32,49
+PROP_1204,3/8/2025,Mumbai,Andheri West,Apartment,2,1279,2,0,Fully Furnished,Ready to Move,Resale,5,1,28959.19,37040000,370.4,18
+PROP_1205,3/10/2025,Patna,Bailey Road,Apartment,2,989,2,1,Fully Furnished,Ready to Move,Resale,4,1,5937.69,5870000,58.7,28
+PROP_1206,3/13/2025,Kolkata,New Town,Apartment,4,2334,4,2,Fully Furnished,Ready to Move,New Booking,2,0,6477.4,15120000,151.2,48
+PROP_1207,3/15/2025,Bengaluru,Yelahanka,Apartment,2,1122,3,1,Semi-Furnished,Ready to Move,Resale,1,1,8788.86,9860000,98.6,9
+PROP_1208,3/17/2025,Hyderabad,Madhapur,Apartment,2,1067,2,1,Semi-Furnished,Ready to Move,Resale,1,2,9212.25,9830000,98.3,69
+PROP_1209,3/19/2025,Bengaluru,Indiranagar,Apartment,2,1009,2,3,Semi-Furnished,Under Construction,New Booking,0,1,7896.19,7970000,79.7,59
+PROP_1210,3/21/2025,Pune,Baner,Apartment,1,502,1,2,Semi-Furnished,Ready to Move,Resale,2,1,10137.16,5090000,50.9,69
+PROP_1211,3/23/2025,Pune,Viman Nagar,Apartment,1,450,1,2,Fully Furnished,Under Construction,New Booking,0,1,8153.61,3670000,36.7,26
+PROP_1212,3/25/2025,Bengaluru,Electronic City,Apartment,2,1225,2,1,Fully Furnished,Under Construction,New Booking,0,1,9718.29,11900000,119,42
+PROP_1213,3/28/2025,Patna,Saguna More,Builder Floor,2,867,3,1,Semi-Furnished,Under Construction,New Booking,0,2,4994.4,4330000,43.3,7
+PROP_1214,3/30/2025,Mumbai,Andheri West,Apartment,3,1716,3,1,Unfurnished,Ready to Move,Resale,5,1,19120.08,32810000,328.1,33
+PROP_1215,4/1/2025,Mumbai,Thane,Apartment,2,1150,2,1,Unfurnished,Ready to Move,New Booking,6,1,21862.54,25140000,251.4,45
+PROP_1216,4/3/2025,Patna,Kankarbagh,Villa,4,3000,4,3,Semi-Furnished,Ready to Move,New Booking,4,0,5401.15,16200000,162,21
+PROP_1217,4/5/2025,Bengaluru,Yelahanka,Villa,4,2897,4,3,Semi-Furnished,Ready to Move,Resale,5,1,11671.52,33810000,338.1,49
+PROP_1218,4/7/2025,Patna,Danapur,Villa,4,3266,4,1,Unfurnished,Ready to Move,Resale,7,1,6194.43,20230000,202.3,32
+PROP_1219,4/9/2025,Hyderabad,Madhapur,Builder Floor,2,1198,1,3,Semi-Furnished,Ready to Move,Resale,0,1,7951.73,9530000,95.3,25
+PROP_1220,4/11/2025,Pune,Viman Nagar,Apartment,2,1023,2,0,Semi-Furnished,Ready to Move,Resale,4,1,6773.71,6930000,69.3,35
+PROP_1221,4/14/2025,Delhi NCR,Rohini,Apartment,1,803,1,1,Semi-Furnished,Ready to Move,New Booking,5,1,7840.12,6300000,63,89
+PROP_1222,4/16/2025,Bengaluru,Yelahanka,Apartment,2,948,2,3,Semi-Furnished,Under Construction,New Booking,0,1,12828.9,12160000,121.6,95
+PROP_1223,4/18/2025,Hyderabad,Gachibowli,Apartment,2,1021,2,3,Semi-Furnished,Ready to Move,New Booking,5,1,8464.81,8640000,86.4,70
+PROP_1224,4/20/2025,Bengaluru,Whitefield,Apartment,4,2029,4,1,Semi-Furnished,Ready to Move,Resale,1,1,11996.84,24340000,243.4,55
+PROP_1225,4/22/2025,Mumbai,Thane,Villa,4,3156,4,1,Semi-Furnished,Ready to Move,New Booking,9,2,31197.65,98460000,984.6,49
+PROP_1226,4/24/2025,Pune,Kothrud,Apartment,3,1877,2,2,Fully Furnished,Ready to Move,Resale,7,2,7582.04,14230000,142.3,134
+PROP_1227,4/26/2025,Bengaluru,Indiranagar,Apartment,2,958,2,2,Unfurnished,Ready to Move,New Booking,0,1,11972.35,11470000,114.7,57
+PROP_1228,4/29/2025,Delhi NCR,Gurgaon Sec 56,Apartment,4,1989,4,0,Semi-Furnished,Under Construction,New Booking,0,1,6814.44,13550000,135.5,46
+PROP_1229,5/1/2025,Patna,Kankarbagh,Builder Floor,3,1639,3,1,Fully Furnished,Under Construction,New Booking,0,1,6256.69,10250000,102.5,65
+PROP_1230,5/3/2025,Mumbai,Powai,Builder Floor,3,1830,2,2,Fully Furnished,Ready to Move,Resale,6,2,26557.54,48600000,486,15
+PROP_1231,5/5/2025,Hyderabad,Gachibowli,Builder Floor,2,1141,1,2,Semi-Furnished,Ready to Move,Resale,7,2,6594.55,7520000,75.2,171
+PROP_1232,5/7/2025,Mumbai,Malad,Builder Floor,3,1825,2,2,Semi-Furnished,Ready to Move,New Booking,11,1,20922.69,38180000,381.8,63
+PROP_1233,5/9/2025,Pune,Kothrud,Builder Floor,2,1038,2,1,Fully Furnished,Under Construction,New Booking,0,0,8905.82,9240000,92.4,63
+PROP_1234,5/11/2025,Pune,Viman Nagar,Apartment,2,1141,3,0,Semi-Furnished,Ready to Move,New Booking,1,1,8840.39,10090000,100.9,29
+PROP_1235,5/13/2025,Mumbai,Powai,Penthouse,3,2343,2,0,Unfurnished,Ready to Move,Resale,1,0,26074.86,61090000,610.9,73
+PROP_1236,5/16/2025,Bengaluru,Hebbal,Apartment,3,1600,4,1,Unfurnished,Ready to Move,New Booking,3,2,8382.31,13410000,134.1,46
+PROP_1237,5/18/2025,Mumbai,Powai,Apartment,2,972,3,1,Fully Furnished,Ready to Move,Resale,1,1,23165.02,22520000,225.2,18
+PROP_1238,5/20/2025,Kolkata,New Town,Builder Floor,3,1983,4,3,Semi-Furnished,Ready to Move,Resale,6,1,6365.52,12620000,126.2,78
+PROP_1239,5/22/2025,Patna,Boring Road,Apartment,3,1642,3,2,Fully Furnished,Under Construction,New Booking,0,2,7203.58,11830000,118.3,41
+PROP_1240,5/24/2025,Patna,Danapur,Penthouse,5,3824,4,3,Unfurnished,Under Construction,New Booking,0,1,7259.4,27760000,277.6,64
+PROP_1241,5/26/2025,Hyderabad,Gachibowli,Villa,3,2200,4,3,Unfurnished,Under Construction,New Booking,0,1,12552.96,27620000,276.2,125
+PROP_1242,5/28/2025,Delhi NCR,Rohini,Builder Floor,3,2003,3,1,Semi-Furnished,Ready to Move,Resale,11,0,9339.92,18710000,187.1,21
+PROP_1243,5/31/2025,Patna,Saguna More,Apartment,3,1569,3,1,Semi-Furnished,Ready to Move,Resale,6,1,5093.63,7990000,79.9,50
+PROP_1244,6/2/2025,Bengaluru,Whitefield,Apartment,3,1652,3,0,Unfurnished,Ready to Move,New Booking,8,1,10578.46,17480000,174.8,38
+PROP_1245,6/4/2025,Mumbai,Andheri West,Villa,5,3643,5,3,Semi-Furnished,Ready to Move,New Booking,0,1,24224.69,88250000,882.5,56
+PROP_1246,6/6/2025,Patna,Boring Road,Apartment,3,1549,3,1,,Ready to Move,New Booking,0,1,5345.92,8280000,82.8,97
+PROP_1247,6/8/2025,Bengaluru,Yelahanka,Builder Floor,3,1961,3,1,Fully Furnished,Ready to Move,Resale,5,1,9579.29,18780000,187.8,34
+PROP_1248,6/10/2025,Bengaluru,Electronic City,Penthouse,4,2922,4,1,Semi-Furnished,Ready to Move,New Booking,2,2,12047.88,35200000,352,15
+PROP_1249,6/12/2025,Bengaluru,Indiranagar,Villa,3,2463,2,1,Semi-Furnished,Ready to Move,New Booking,9,2,11269.07,27760000,277.6,56
+PROP_1250,6/14/2025,Bengaluru,Whitefield,Villa,5,4004,6,1,Semi-Furnished,Ready to Move,Resale,13,0,11835.26,47390000,473.9,62
+PROP_1251,6/17/2025,Bengaluru,Whitefield,Apartment,2,1264,1,2,Unfurnished,Under Construction,New Booking,0,1,8443.51,10670000,106.7,96
+PROP_1252,6/19/2025,Kolkata,Rajarhat,Builder Floor,2,1030,1,3,Unfurnished,Ready to Move,Resale,6,0,8167.24,8410000,84.1,51
+PROP_1253,6/21/2025,Mumbai,Powai,Villa,4,3520,4,1,Semi-Furnished,Ready to Move,Resale,1,0,22511.71,79240000,792.4,43
+PROP_1254,6/23/2025,Hyderabad,Gachibowli,Apartment,2,1151,2,1,Semi-Furnished,Under Construction,New Booking,0,1,8307.06,9560000,95.6,13
+PROP_1255,6/25/2025,Bengaluru,Yelahanka,Apartment,3,1310,3,1,Unfurnished,Ready to Move,Resale,0,1,10933.19,14320000,143.2,43
+PROP_1256,6/27/2025,Bengaluru,Indiranagar,Villa,5,4180,4,1,Unfurnished,Ready to Move,Resale,4,0,12661.97,52930000,529.3,60
+PROP_1257,6/29/2025,Delhi NCR,Rohini,Apartment,3,1404,4,1,Semi-Furnished,Ready to Move,Resale,1,1,9851.63,13830000,138.3,10
+PROP_1258,7/1/2025,Patna,Danapur,Apartment,2,1118,2,2,Semi-Furnished,Under Construction,New Booking,0,1,6233.93,6970000,69.7,45
+PROP_1259,7/4/2025,Pune,Wakad,Apartment,1,633,1,1,Semi-Furnished,Under Construction,New Booking,0,1,7629.24,4830000,48.3,33
+PROP_1260,7/6/2025,Pune,Wakad,Builder Floor,3,1507,3,1,Unfurnished,Ready to Move,New Booking,17,2,7228.57,10890000,108.9,89
+PROP_1261,7/8/2025,Hyderabad,Kondapur,Builder Floor,3,1696,3,1,Fully Furnished,Ready to Move,Resale,4,1,8943.13,15170000,151.7,17
+PROP_1262,7/10/2025,Bengaluru,Whitefield,Apartment,2,1279,3,0,Semi-Furnished,Ready to Move,New Booking,4,1,9325.05,11930000,119.3,29
+PROP_1263,7/12/2025,Delhi NCR,Rohini,Apartment,2,1026,2,1,Unfurnished,Under Construction,New Booking,0,1,8298.21,8510000,85.1,39
+PROP_1264,7/14/2025,Delhi NCR,Dwarka,Villa,3,2274,3,3,Semi-Furnished,Ready to Move,Resale,1,2,10384.46,23610000,236.1,64
+PROP_1265,7/16/2025,Pune,Kothrud,Builder Floor,2,880,2,2,Fully Furnished,Ready to Move,Resale,1,2,5040,4440000,44.4,31
+PROP_1266,7/19/2025,Bengaluru,Hebbal,Apartment,2,1173,2,1,Unfurnished,Ready to Move,New Booking,5,0,10602.05,12440000,124.4,37
+PROP_1267,7/21/2025,Mumbai,Malad,Apartment,2,1050,2,1,Unfurnished,Ready to Move,Resale,7,0,18685.78,19620000,196.2,42
+PROP_1268,7/23/2025,Hyderabad,Kondapur,Apartment,3,1604,4,1,Fully Furnished,Under Construction,New Booking,0,1,7994.69,12820000,128.2,66
+PROP_1269,7/25/2025,Bengaluru,Yelahanka,Villa,4,3457,4,2,Semi-Furnished,Ready to Move,Resale,0,1,11406.55,39430000,394.3,31
+PROP_1270,7/27/2025,Hyderabad,Madhapur,Apartment,2,931,2,2,Semi-Furnished,Ready to Move,Resale,0,1,8146.03,7580000,75.8,59
+PROP_1271,7/29/2025,Hyderabad,Madhapur,Apartment,3,1643,3,1,Semi-Furnished,Ready to Move,Resale,0,1,6961.62,11440000,114.4,34
+PROP_1272,7/31/2025,Hyderabad,Gachibowli,Apartment,1,450,1,1,Unfurnished,Ready to Move,Resale,0,2,10132.86,4560000,45.6,94
+PROP_1273,8/2/2025,Mumbai,Malad,Apartment,2,1334,3,1,Unfurnished,Ready to Move,New Booking,3,1,22921.92,30580000,305.8,43
+PROP_1274,8/5/2025,Hyderabad,Madhapur,Apartment,2,1071,3,1,Unfurnished,Ready to Move,New Booking,5,2,7723.06,8270000,82.7,45
+PROP_1275,8/7/2025,Pune,Baner,Apartment,1,521,1,2,Semi-Furnished,Ready to Move,New Booking,5,1,9612.18,5010000,50.1,43
+PROP_1276,8/9/2025,Hyderabad,Gachibowli,Apartment,3,1837,4,1,Semi-Furnished,Ready to Move,New Booking,0,2,6854.53,12590000,125.9,38
+PROP_1277,8/11/2025,Mumbai,Thane,Apartment,3,1689,3,1,Semi-Furnished,Ready to Move,Resale,1,0,20554,34720000,347.2,48
+PROP_1278,8/13/2025,Hyderabad,Miyapur,Apartment,3,1664,3,2,Unfurnished,Ready to Move,Resale,1,1,7611.21,12670000,126.7,78
+PROP_1279,8/15/2025,Bengaluru,Yelahanka,Apartment,1,872,1,1,Semi-Furnished,Ready to Move,New Booking,4,2,10038.41,8750000,87.5,27
+PROP_1280,8/17/2025,Bengaluru,Whitefield,Apartment,3,1691,3,1,Semi-Furnished,Ready to Move,New Booking,5,1,11880.89,20090000,200.9,59
+PROP_1281,8/20/2025,Bengaluru,Whitefield,Penthouse,5,3951,5,3,Semi-Furnished,Under Construction,New Booking,0,1,10284.51,40630000,406.3,13
+PROP_1282,8/22/2025,Delhi NCR,Noida Sec 62,Apartment,4,2128,4,2,Unfurnished,Ready to Move,Resale,2,1,8564.01,18220000,182.2,21
+PROP_1283,8/24/2025,Pune,Wakad,Apartment,3,1621,3,1,Semi-Furnished,Ready to Move,Resale,0,1,7789.79,12630000,126.3,24
+PROP_1284,8/26/2025,Mumbai,Powai,Apartment,1,450,1,1,Unfurnished,Ready to Move,Resale,9,1,20283.38,9130000,91.3,73
+PROP_1285,8/28/2025,Mumbai,Powai,Apartment,1,482,1,3,Semi-Furnished,Under Construction,New Booking,0,1,24556.51,11840000,118.4,130
+PROP_1286,8/30/2025,Pune,Hinjewadi,Builder Floor,2,1540,3,2,Unfurnished,Under Construction,New Booking,0,0,7326.86,11280000,112.8,55
+PROP_1287,9/1/2025,Pune,Viman Nagar,Apartment,4,2102,3,3,,Under Construction,New Booking,0,1,8783.78,18460000,184.6,31
+PROP_1288,9/3/2025,Bengaluru,Indiranagar,Apartment,2,948,1,2,Fully Furnished,Ready to Move,New Booking,2,0,13273.7,12580000,125.8,51
+PROP_1289,9/6/2025,Bengaluru,Yelahanka,Apartment,2,1150,3,1,Semi-Furnished,Ready to Move,New Booking,9,1,9289.98,10680000,106.8,39
+PROP_1290,9/8/2025,Mumbai,Malad,Apartment,3,1464,3,0,Semi-Furnished,Ready to Move,New Booking,1,1,24304.65,35580000,355.8,36
+PROP_1291,9/10/2025,Pune,Wakad,Apartment,2,1032,1,0,Semi-Furnished,Ready to Move,Resale,3,2,10936.41,11290000,112.9,56
+PROP_1292,9/12/2025,Kolkata,New Town,Apartment,2,903,2,3,Semi-Furnished,Under Construction,New Booking,0,0,6351.95,5740000,57.4,69
+PROP_1293,9/14/2025,Mumbai,Andheri West,Apartment,2,847,2,1,Semi-Furnished,Ready to Move,New Booking,20,0,20338.53,17230000,172.3,53
+PROP_1294,9/16/2025,Mumbai,Malad,Apartment,1,609,1,2,Semi-Furnished,Under Construction,New Booking,0,0,21042.79,12820000,128.2,21
+PROP_1295,9/18/2025,Kolkata,Behala,Villa,5,3421,5,1,Semi-Furnished,Under Construction,New Booking,0,1,6922.32,23680000,236.8,63
+PROP_1296,9/21/2025,Bengaluru,Hebbal,Builder Floor,4,2423,3,1,Semi-Furnished,Ready to Move,Resale,20,0,8235.44,19950000,199.5,20
+PROP_1297,9/23/2025,Mumbai,Malad,Apartment,1,745,1,1,Unfurnished,Under Construction,New Booking,0,1,24152,17990000,179.9,43
+PROP_1298,9/25/2025,Bengaluru,Yelahanka,Apartment,2,932,2,0,Semi-Furnished,Under Construction,New Booking,0,1,10381.95,9680000,96.8,65
+PROP_1299,9/27/2025,Delhi NCR,Noida Sec 62,Apartment,1,450,1,1,Fully Furnished,Ready to Move,Resale,0,1,11048.94,4970000,49.7,35
+PROP_1300,9/29/2025,Mumbai,Powai,Apartment,4,2186,3,2,Semi-Furnished,Ready to Move,Resale,10,1,17794.77,38900000,389,67
+PROP_1301,10/1/2025,Delhi NCR,Gurgaon Sec 56,Apartment,2,1122,2,1,Unfurnished,Ready to Move,Resale,2,1,10892.49,12220000,122.2,96
+PROP_1302,10/3/2025,Delhi NCR,Gurgaon Sec 56,Apartment,2,921,2,1,Fully Furnished,Ready to Move,Resale,4,1,9637.51,8880000,88.8,127
+PROP_1303,10/5/2025,Hyderabad,Miyapur,Apartment,3,1472,3,1,Semi-Furnished,Ready to Move,New Booking,0,0,7707.44,11350000,113.5,15
+PROP_1304,10/8/2025,Patna,Bailey Road,Villa,3,1912,4,2,Fully Furnished,Ready to Move,Resale,6,1,6541.15,12510000,125.1,37
+PROP_1305,10/10/2025,Hyderabad,Miyapur,Apartment,3,1700,3,1,Unfurnished,Ready to Move,New Booking,4,1,7635.17,12980000,129.8,34
+PROP_1306,10/12/2025,Delhi NCR,Dwarka,Apartment,3,1469,2,1,Unfurnished,Ready to Move,New Booking,7,2,6963.03,10230000,102.3,62
+PROP_1307,10/14/2025,Delhi NCR,Dwarka,Builder Floor,2,1135,3,1,Unfurnished,Ready to Move,New Booking,1,1,8834.54,10030000,100.3,36
+PROP_1308,10/16/2025,Hyderabad,Kondapur,Builder Floor,4,2522,3,2,Semi-Furnished,Ready to Move,New Booking,9,1,7114.35,17940000,179.4,41
+PROP_1309,10/18/2025,Delhi NCR,Indirapuram,Apartment,3,1631,3,2,Semi-Furnished,Ready to Move,New Booking,2,1,8927.35,14560000,145.6,58
+PROP_1310,10/20/2025,Delhi NCR,Rohini,Apartment,3,1581,3,3,Unfurnished,Under Construction,New Booking,0,1,8924.07,14110000,141.1,14
+PROP_1311,10/23/2025,Kolkata,New Town,Apartment,4,2295,4,3,Fully Furnished,Ready to Move,New Booking,1,1,6493.33,14900000,149,31
+PROP_1312,10/25/2025,Mumbai,Malad,Apartment,1,477,1,3,Semi-Furnished,Ready to Move,New Booking,7,2,14473.13,6900000,69,51
+PROP_1313,10/27/2025,Bengaluru,Electronic City,Builder Floor,3,1931,3,1,Fully Furnished,Ready to Move,New Booking,2,1,12629.01,24390000,243.9,38
+PROP_1314,10/29/2025,Hyderabad,Madhapur,Apartment,1,567,2,1,Unfurnished,Ready to Move,New Booking,,1,7413.79,4200000,42,27
+PROP_1315,10/31/2025,Kolkata,Salt Lake,Apartment,2,1139,1,1,Fully Furnished,Ready to Move,New Booking,5,1,6929.58,7890000,78.9,39
+PROP_1316,11/2/2025,Kolkata,Salt Lake,Apartment,4,2082,3,1,Unfurnished,Under Construction,New Booking,0,1,7173.16,14930000,149.3,19
+PROP_1317,11/4/2025,Mumbai,Powai,Apartment,1,455,1,1,Semi-Furnished,Under Construction,New Booking,0,2,23785.8,10820000,108.2,97
+PROP_1318,11/6/2025,Bengaluru,Electronic City,Apartment,2,989,2,1,Semi-Furnished,Ready to Move,New Booking,10,1,8839.02,8740000,87.4,44
+PROP_1319,11/9/2025,Kolkata,Rajarhat,Villa,3,2575,3,1,Unfurnished,Ready to Move,Resale,3,0,7599.6,19570000,195.7,137
+PROP_1320,11/11/2025,Kolkata,Rajarhat,Villa,3,2563,3,1,Semi-Furnished,Ready to Move,New Booking,7,1,7318.53,18760000,187.6,25
+PROP_1321,11/13/2025,Delhi NCR,Indirapuram,Apartment,2,1001,3,1,Semi-Furnished,Ready to Move,Resale,2,1,10773.66,10780000,107.8,13
+PROP_1322,11/15/2025,Mumbai,Andheri West,Apartment,3,1714,4,2,Semi-Furnished,Ready to Move,Resale,4,2,26375.61,45210000,452.1,53
+PROP_1323,11/17/2025,Pune,Kothrud,Apartment,2,1324,2,2,Semi-Furnished,Ready to Move,Resale,1,1,7784.49,10310000,103.1,53
+PROP_1324,11/19/2025,Patna,Bailey Road,Villa,3,1972,2,2,Unfurnished,Ready to Move,New Booking,0,1,7807.32,15400000,154,39
+PROP_1325,11/21/2025,Bengaluru,Whitefield,Apartment,2,1074,2,2,Unfurnished,Ready to Move,New Booking,0,2,8587.13,9220000,92.2,72
+PROP_1326,11/23/2025,Bengaluru,Whitefield,Apartment,1,871,1,0,Unfurnished,Ready to Move,New Booking,9,0,9346.63,8140000,81.4,109
+PROP_1327,11/26/2025,Hyderabad,Miyapur,Apartment,3,1634,3,1,Semi-Furnished,Ready to Move,Resale,7,2,5801.9,9480000,94.8,71
+PROP_1328,11/28/2025,Mumbai,Andheri West,Apartment,2,1033,2,1,Semi-Furnished,Ready to Move,Resale,3,1,30270.58,31270000,312.7,70
+PROP_1329,11/30/2025,Bengaluru,Hebbal,Apartment,2,998,2,2,Unfurnished,Under Construction,New Booking,0,1,11684.76,11660000,116.6,69
+PROP_1330,12/2/2025,Pune,Baner,Apartment,1,450,1,1,Semi-Furnished,Under Construction,New Booking,0,2,6675.08,3000000,30,107
+PROP_1331,12/4/2025,Pune,Kothrud,Apartment,3,1641,2,3,Unfurnished,Ready to Move,Resale,4,1,9312.83,15280000,152.8,37
+PROP_1332,12/6/2025,Patna,Kankarbagh,Apartment,2,961,3,2,Semi-Furnished,Ready to Move,New Booking,1,1,6413.57,6160000,61.6,59
+PROP_1333,12/8/2025,Patna,Saguna More,Apartment,4,2260,4,3,Semi-Furnished,Ready to Move,New Booking,5,0,5705.66,12890000,128.9,9
+PROP_1334,12/11/2025,Hyderabad,Miyapur,Villa,4,3046,3,1,Semi-Furnished,Ready to Move,New Booking,3,0,11052.68,33670000,336.7,28
+PROP_1335,12/13/2025,Mumbai,Thane,Apartment,3,1471,3,0,Semi-Furnished,Ready to Move,New Booking,1,1,25800.75,37950000,379.5,35
+PROP_1336,12/15/2025,Pune,Hinjewadi,Villa,5,3647,6,0,Unfurnished,Ready to Move,New Booking,1,1,11118.18,40550000,405.5,19
+PROP_1337,12/17/2025,Pune,Hinjewadi,Apartment,1,487,1,2,Unfurnished,Ready to Move,Resale,6,0,6644.9,3240000,32.4,45
+PROP_1338,12/19/2025,Mumbai,Malad,Villa,4,2943,4,3,Unfurnished,Ready to Move,New Booking,4,2,23833.17,70140000,701.4,28
+PROP_1339,12/21/2025,Patna,Boring Road,Builder Floor,3,1588,3,1,Semi-Furnished,Ready to Move,Resale,6,1,5825.02,9250000,92.5,34
+PROP_1340,12/23/2025,Pune,Hinjewadi,Apartment,2,1078,2,2,Unfurnished,Under Construction,New Booking,,2,7289.6,7860000,78.6,45
+PROP_1341,12/25/2025,Hyderabad,Miyapur,Apartment,3,1850,3,0,Semi-Furnished,Under Construction,New Booking,0,1,6195.5,11460000,114.6,44
+PROP_1342,12/28/2025,Bengaluru,Electronic City,Builder Floor,3,1655,3,2,Unfurnished,Ready to Move,New Booking,5,2,11987.11,19840000,198.4,39
+PROP_1343,12/30/2025,Pune,Viman Nagar,Apartment,2,1115,2,1,Semi-Furnished,Ready to Move,New Booking,2,2,9461.99,10550000,105.5,41
+PROP_1344,1/1/2026,Delhi NCR,Rohini,Penthouse,3,2274,4,0,Semi-Furnished,Ready to Move,New Booking,4,2,6206.77,14110000,141.1,24
+PROP_1345,1/3/2026,Bengaluru,Electronic City,Apartment,4,2072,4,2,Fully Furnished,Ready to Move,Resale,2,2,9701.74,20100000,201,18
+PROP_1346,1/5/2026,Bengaluru,Whitefield,Apartment,2,1151,2,1,Semi-Furnished,Ready to Move,New Booking,13,2,9003.83,10360000,103.6,102
+PROP_1347,1/7/2026,Bengaluru,Hebbal,Villa,4,3199,4,0,Semi-Furnished,Ready to Move,New Booking,2,2,12578.18,40240000,402.4,57
+PROP_1348,1/9/2026,Patna,Danapur,Builder Floor,2,1445,2,2,Semi-Furnished,Under Construction,New Booking,0,2,4636.66,6700000,67,35
+PROP_1349,1/12/2026,Delhi NCR,Indirapuram,Apartment,3,1572,4,2,Unfurnished,Ready to Move,Resale,1,1,8965.38,14090000,140.9,31
+PROP_1350,1/14/2026,Pune,Hinjewadi,Apartment,2,1013,3,1,Fully Furnished,Ready to Move,New Booking,9,1,7141.22,7230000,72.3,69
+PROP_1351,1/16/2026,Mumbai,Andheri West,Apartment,1,507,2,1,,Ready to Move,New Booking,4,1,18081.63,9170000,91.7,41
+PROP_1352,1/18/2026,Delhi NCR,Gurgaon Sec 56,Apartment,4,1999,5,2,Semi-Furnished,Ready to Move,Resale,0,1,7909.83,15810000,158.1,20
+PROP_1353,1/20/2026,Kolkata,Rajarhat,Builder Floor,3,2053,3,0,Unfurnished,Ready to Move,Resale,2,1,5840.84,11990000,119.9,13
+PROP_1354,1/22/2026,Delhi NCR,Rohini,Builder Floor,4,2302,3,1,Fully Furnished,Ready to Move,New Booking,1,1,11334.12,26090000,260.9,66
+PROP_1355,1/24/2026,Bengaluru,Indiranagar,Apartment,3,1587,3,0,Semi-Furnished,Ready to Move,Resale,7,0,9354.93,14850000,148.5,44
+PROP_1356,1/26/2026,Bengaluru,Hebbal,Apartment,2,848,2,1,Unfurnished,Ready to Move,Resale,2,2,11398.64,9670000,96.7,45
+PROP_1357,1/29/2026,Hyderabad,Kukatpally,Apartment,4,2067,3,1,Semi-Furnished,Ready to Move,New Booking,4,1,9823.58,20310000,203.1,109
+PROP_1358,1/31/2026,Bengaluru,Hebbal,Apartment,2,1117,2,1,Semi-Furnished,Ready to Move,New Booking,2,1,10059.29,11240000,112.4,8
+PROP_1359,2/2/2026,Mumbai,Thane,Penthouse,4,3618,5,1,Semi-Furnished,Ready to Move,Resale,0,1,22662.45,81990000,819.9,43
+PROP_1360,2/4/2026,Bengaluru,Hebbal,Villa,5,3585,5,1,Fully Furnished,Ready to Move,New Booking,0,1,11949.05,42840000,428.4,23
+PROP_1361,2/6/2026,Mumbai,Andheri West,Apartment,3,1512,4,3,Semi-Furnished,Ready to Move,New Booking,5,1,23163.11,35020000,350.2,29
+PROP_1362,2/8/2026,Delhi NCR,Rohini,Apartment,3,1453,3,0,Semi-Furnished,Ready to Move,New Booking,1,1,8154.58,11850000,118.5,71
+PROP_1363,2/10/2026,Bengaluru,Electronic City,Penthouse,5,4032,5,1,Semi-Furnished,Ready to Move,Resale,0,1,10904.79,43970000,439.7,101
+PROP_1364,2/13/2026,Pune,Baner,Apartment,1,567,1,1,Unfurnished,Ready to Move,Resale,1,1,6784.37,3850000,38.5,37
+PROP_1365,2/15/2026,Patna,Saguna More,Apartment,3,1722,3,1,,Ready to Move,Resale,1,2,5172.74,8910000,89.1,60
+PROP_1366,2/17/2026,Patna,Kankarbagh,Apartment,2,1034,1,2,Semi-Furnished,Ready to Move,New Booking,0,2,3658.32,3780000,37.8,113
+PROP_1367,2/19/2026,Hyderabad,Miyapur,Apartment,3,1484,3,1,Semi-Furnished,Under Construction,New Booking,0,0,9053.17,13430000,134.3,76
+PROP_1368,2/21/2026,Pune,Kothrud,Villa,3,2146,3,1,Fully Furnished,Ready to Move,New Booking,12,0,11545.54,24780000,247.8,67
+PROP_1369,2/23/2026,Kolkata,Salt Lake,Apartment,3,1809,2,2,Fully Furnished,Under Construction,New Booking,0,1,7907.85,14310000,143.1,37
+PROP_1370,2/25/2026,Delhi NCR,Noida Sec 62,Apartment,2,1053,2,3,Semi-Furnished,Ready to Move,Resale,0,2,8793.51,9260000,92.6,6
+PROP_1371,2/27/2026,Hyderabad,Miyapur,Villa,3,2208,3,1,Unfurnished,Ready to Move,Resale,16,2,7787.36,17190000,171.9,73
+PROP_1372,3/2/2026,Pune,Kothrud,Apartment,4,2197,4,1,Semi-Furnished,Ready to Move,New Booking,4,0,8386.68,18430000,184.3,102
+PROP_1373,3/4/2026,Hyderabad,Miyapur,Apartment,1,607,1,1,Unfurnished,Ready to Move,Resale,8,0,9025.84,5480000,54.8,42
+PROP_1374,3/6/2026,Bengaluru,Whitefield,Apartment,4,2128,5,1,Unfurnished,Under Construction,New Booking,0,1,10458.11,22250000,222.5,48
+PROP_1375,3/8/2026,Bengaluru,Electronic City,Apartment,3,1512,2,2,Semi-Furnished,Ready to Move,Resale,5,2,10654.84,16110000,161.1,29
+PROP_1376,3/10/2026,Bengaluru,Whitefield,Apartment,4,2290,4,2,Semi-Furnished,Ready to Move,Resale,0,1,11408.7,26130000,261.3,24
+PROP_1377,3/12/2026,Patna,Bailey Road,Apartment,3,1755,4,1,Unfurnished,Under Construction,New Booking,0,2,5188.99,9110000,91.1,11
+PROP_1378,3/14/2026,Mumbai,Bandra,Builder Floor,2,1156,3,1,Fully Furnished,Ready to Move,New Booking,0,1,24731.87,28590000,285.9,21
+PROP_1379,3/16/2026,Mumbai,Powai,Villa,5,3536,5,1,Unfurnished,Ready to Move,New Booking,1,0,28346.66,100230000,1002.3,33
+PROP_1380,3/19/2026,Mumbai,Andheri West,Apartment,3,1501,3,3,Fully Furnished,Ready to Move,New Booking,7,0,24444.33,36690000,366.9,42
+PROP_1381,3/21/2026,Hyderabad,Kukatpally,Apartment,3,1665,3,1,Unfurnished,Ready to Move,Resale,4,1,7491.83,12470000,124.7,65
+PROP_1382,3/23/2026,Bengaluru,Electronic City,Apartment,1,450,2,3,Fully Furnished,Under Construction,New Booking,0,1,10604.9,4770000,47.7,27
+PROP_1383,3/25/2026,Mumbai,Andheri West,Builder Floor,2,1459,2,0,Semi-Furnished,Ready to Move,Resale,1,0,20847.05,30420000,304.2,44
+PROP_1384,3/27/2026,Delhi NCR,Noida Sec 62,Apartment,1,757,1,3,Semi-Furnished,Ready to Move,New Booking,19,2,7471.26,5660000,56.6,35
+PROP_1385,3/29/2026,Mumbai,Thane,Villa,3,2207,2,2,Fully Furnished,Ready to Move,Resale,3,0,21477.48,47400000,474,11
+PROP_1386,3/31/2026,Hyderabad,Miyapur,Apartment,2,1183,3,2,Semi-Furnished,Ready to Move,Resale,0,1,8277.35,9790000,97.9,34
+PROP_1387,4/3/2026,Pune,Kothrud,Villa,3,1936,4,3,Fully Furnished,Ready to Move,Resale,0,0,11027.99,21350000,213.5,41
+PROP_1388,4/5/2026,Pune,Wakad,Villa,4,2922,3,3,Unfurnished,Under Construction,New Booking,0,1,8816.26,25760000,257.6,19
+PROP_1389,4/7/2026,Mumbai,Andheri West,Apartment,2,1146,2,1,Unfurnished,Ready to Move,New Booking,20,1,21842.4,25030000,250.3,27
+PROP_1390,4/9/2026,Pune,Wakad,Apartment,2,1080,2,3,Unfurnished,Under Construction,New Booking,0,1,6191.99,6690000,66.9,59
+PROP_1391,4/11/2026,Bengaluru,Electronic City,Builder Floor,3,2123,3,1,Unfurnished,Ready to Move,Resale,12,2,8618.66,18300000,183,21
+PROP_1392,4/13/2026,Patna,Bailey Road,Villa,4,3117,3,1,Unfurnished,Ready to Move,New Booking,2,1,6534.78,20370000,203.7,43
+PROP_1393,4/15/2026,Delhi NCR,Indirapuram,Apartment,4,2201,4,1,Semi-Furnished,Ready to Move,New Booking,20,2,8139.43,17910000,179.1,38
+PROP_1394,4/17/2026,Delhi NCR,Dwarka,Apartment,3,1680,2,1,Fully Furnished,Ready to Move,Resale,0,0,11009.91,18500000,185,77
+PROP_1395,4/20/2026,Bengaluru,Hebbal,Apartment,2,1232,3,1,Fully Furnished,Ready to Move,Resale,2,2,9697.2,11950000,119.5,45
+PROP_1396,4/22/2026,Delhi NCR,Gurgaon Sec 56,Builder Floor,3,2283,4,0,Semi-Furnished,Ready to Move,Resale,0,1,11499.47,26250000,262.5,40
+PROP_1397,4/24/2026,Mumbai,Andheri West,Apartment,3,1709,2,2,Semi-Furnished,Ready to Move,New Booking,0,0,19304.61,32990000,329.9,57
+PROP_1398,4/26/2026,Delhi NCR,Dwarka,Apartment,2,1120,2,0,Semi-Furnished,Under Construction,New Booking,0,2,9615.29,10770000,107.7,31
+PROP_1399,4/28/2026,Delhi NCR,Noida Sec 62,Apartment,2,1020,2,1,Semi-Furnished,Under Construction,New Booking,0,0,9797.24,9990000,99.9,46
+PROP_1400,4/30/2026,Pune,Wakad,Villa,4,3255,3,2,Fully Furnished,Under Construction,New Booking,0,1,10546.69,34330000,343.3,57
+PROP_1401,5/2/2026,Delhi NCR,Rohini,Builder Floor,3,1812,3,3,Semi-Furnished,Under Construction,New Booking,0,2,7966.36,14440000,144.4,57
+PROP_1402,5/5/2026,Kolkata,Behala,Apartment,3,1936,3,1,Unfurnished,Ready to Move,Resale,1,0,7220.16,13980000,139.8,17
+PROP_1403,5/7/2026,Bengaluru,Whitefield,Apartment,2,1060,2,1,Semi-Furnished,Ready to Move,Resale,13,2,9548.66,10120000,101.2,19
+PROP_1404,5/9/2026,Hyderabad,Madhapur,Apartment,2,1385,2,1,,Ready to Move,New Booking,0,1,7109.53,9850000,98.5,75
+PROP_1405,5/11/2026,Mumbai,Malad,Villa,4,2905,3,0,Fully Furnished,Under Construction,New Booking,0,1,30167.56,87640000,876.4,9
+PROP_1406,5/13/2026,Bengaluru,Yelahanka,Apartment,3,1661,3,1,Semi-Furnished,Ready to Move,Resale,0,2,7177.09,11920000,119.2,28
+PROP_1407,5/15/2026,Mumbai,Bandra,Apartment,4,2240,4,2,Unfurnished,Ready to Move,New Booking,0,1,20753.54,46490000,464.9,51
+PROP_1408,5/17/2026,Mumbai,Thane,Apartment,3,1480,3,2,Unfurnished,Ready to Move,New Booking,2,1,21916.32,32440000,324.4,44
+PROP_1409,5/19/2026,Delhi NCR,Rohini,Apartment,1,668,2,0,Fully Furnished,Under Construction,New Booking,0,1,10743.78,7180000,71.8,83
+PROP_1410,5/22/2026,Kolkata,Rajarhat,Apartment,1,564,1,3,Semi-Furnished,Ready to Move,Resale,11,1,6420.52,3620000,36.2,71
+PROP_1411,5/24/2026,Patna,Saguna More,Apartment,2,1020,2,2,Unfurnished,Ready to Move,New Booking,0,1,4721.68,4820000,48.2,56
+PROP_1412,5/26/2026,Mumbai,Malad,Apartment,4,2137,4,3,Semi-Furnished,Ready to Move,New Booking,8,1,26956.58,57610000,576.1,66
+PROP_1413,5/28/2026,Patna,Boring Road,Apartment,3,1693,3,2,Unfurnished,Under Construction,New Booking,0,1,5141.51,8700000,87,22
+PROP_1414,5/30/2026,Bengaluru,Electronic City,Apartment,2,1284,3,1,Unfurnished,Under Construction,New Booking,0,1,11099.38,14250000,142.5,50
+PROP_1415,6/1/2026,Bengaluru,Yelahanka,Builder Floor,3,1800,3,1,Fully Furnished,Under Construction,New Booking,0,1,12642.2,22760000,227.6,93
+PROP_1416,6/3/2026,Pune,Viman Nagar,Apartment,3,1539,3,3,Semi-Furnished,Under Construction,New Booking,0,1,8927.02,13740000,137.4,32
+PROP_1417,6/6/2026,Bengaluru,Hebbal,Villa,3,1992,3,2,Semi-Furnished,Ready to Move,Resale,0,1,13102.95,26100000,261,17
+PROP_1418,6/8/2026,Mumbai,Bandra,Apartment,3,1696,3,1,Unfurnished,Under Construction,New Booking,0,1,14672.61,24880000,248.8,104
+PROP_1419,6/10/2026,Hyderabad,Gachibowli,Apartment,1,666,1,1,Semi-Furnished,Ready to Move,Resale,9,1,7534.38,5020000,50.2,46
+PROP_1420,6/12/2026,Pune,Hinjewadi,Apartment,2,982,2,2,Fully Furnished,Ready to Move,New Booking,1,2,7823.88,7680000,76.8,93
+PROP_1421,6/14/2026,Pune,Kothrud,Apartment,4,2288,5,2,Semi-Furnished,Under Construction,New Booking,0,1,8041.54,18400000,184,24
+PROP_1422,6/16/2026,Pune,Viman Nagar,Apartment,3,1657,2,3,Semi-Furnished,Ready to Move,Resale,5,1,11005.47,18240000,182.4,56
+PROP_1423,6/18/2026,Mumbai,Malad,Apartment,3,1846,3,3,Semi-Furnished,Ready to Move,Resale,1,2,30571.62,56440000,564.4,21
+PROP_1424,6/20/2026,Hyderabad,Gachibowli,Penthouse,4,2785,4,3,Semi-Furnished,Under Construction,New Booking,0,1,9484.55,26410000,264.1,32
+PROP_1425,6/23/2026,Pune,Hinjewadi,Villa,3,2435,3,1,Unfurnished,Ready to Move,Resale,6,1,8579.74,20890000,208.9,64
+PROP_1426,6/25/2026,Mumbai,Bandra,Apartment,2,1007,2,2,Fully Furnished,Under Construction,New Booking,0,1,27429.03,27620000,276.2,48
+PROP_1427,6/27/2026,Mumbai,Powai,Builder Floor,3,2021,3,1,Semi-Furnished,Ready to Move,New Booking,20,1,15004.74,30320000,303.2,27
+PROP_1428,6/29/2026,Mumbai,Bandra,Apartment,2,932,1,1,Unfurnished,Ready to Move,Resale,1,2,28772.68,26820000,268.2,41
+PROP_1429,7/1/2026,Kolkata,Garia,Villa,3,2082,3,2,Semi-Furnished,Ready to Move,Resale,4,1,8717.08,18150000,181.5,67
+PROP_1430,7/3/2026,Bengaluru,Indiranagar,Penthouse,3,2388,4,1,Unfurnished,Ready to Move,Resale,1,1,8896.88,21250000,212.5,68
+PROP_1431,7/5/2026,Mumbai,Bandra,Villa,3,2215,2,1,Unfurnished,Ready to Move,Resale,6,2,28583.92,63310000,633.1,64
+PROP_1432,7/8/2026,Delhi NCR,Indirapuram,Apartment,1,593,1,1,Semi-Furnished,Under Construction,New Booking,0,1,10156.62,6020000,60.2,55
+PROP_1433,7/10/2026,Patna,Saguna More,Apartment,3,1645,3,2,Semi-Furnished,Under Construction,New Booking,0,2,6055.39,9960000,99.6,17
+PROP_1434,7/12/2026,Pune,Kothrud,Apartment,4,1967,4,3,Semi-Furnished,Ready to Move,New Booking,6,1,8956.23,17620000,176.2,35
+PROP_1435,7/14/2026,Bengaluru,Whitefield,Villa,4,2501,3,2,,Ready to Move,New Booking,0,1,12553.89,31400000,314,20
+PROP_1436,7/16/2026,Hyderabad,Miyapur,Apartment,3,1416,3,2,Fully Furnished,Under Construction,New Booking,0,0,10766.8,15250000,152.5,58
+PROP_1437,7/18/2026,Hyderabad,Madhapur,Villa,3,2201,3,1,Semi-Furnished,Ready to Move,New Booking,,1,8172.69,17990000,179.9,13
+PROP_1438,7/20/2026,Delhi NCR,Indirapuram,Apartment,4,2320,4,1,Fully Furnished,Ready to Move,New Booking,0,1,13406.64,31100000,311,35
+PROP_1439,7/22/2026,Delhi NCR,Rohini,Apartment,3,1697,3,2,Semi-Furnished,Ready to Move,New Booking,1,1,10840.08,18400000,184,57
+PROP_1440,7/25/2026,Kolkata,Salt Lake,Builder Floor,3,2071,3,1,Semi-Furnished,Ready to Move,Resale,1,2,6993.06,14480000,144.8,23
+PROP_1441,7/27/2026,Delhi NCR,Gurgaon Sec 56,Apartment,3,1670,2,1,Unfurnished,Under Construction,New Booking,0,1,8289.11,13840000,138.4,67
+PROP_1442,7/29/2026,Pune,Hinjewadi,Apartment,2,916,2,1,Unfurnished,Ready to Move,New Booking,1,1,7510.92,6880000,68.8,47
+PROP_1443,7/31/2026,Delhi NCR,Noida Sec 62,Villa,3,2354,3,3,Unfurnished,Under Construction,New Booking,0,1,11176.52,26310000,263.1,132
+PROP_1444,8/2/2026,Mumbai,Andheri West,Apartment,3,1783,2,1,Semi-Furnished,Ready to Move,New Booking,7,1,18960.12,33810000,338.1,70
+PROP_1445,8/4/2026,Delhi NCR,Gurgaon Sec 56,Apartment,3,1721,3,1,Unfurnished,Ready to Move,New Booking,2,2,7927.42,13640000,136.4,64
+PROP_1446,8/6/2026,Bengaluru,Yelahanka,Apartment,2,1202,3,1,Unfurnished,Ready to Move,New Booking,1,1,10716.85,12880000,128.8,107
+PROP_1447,8/8/2026,Bengaluru,Yelahanka,Apartment,3,1477,3,0,,Ready to Move,New Booking,4,1,8029.88,11860000,118.6,35
+PROP_1448,8/11/2026,Delhi NCR,Gurgaon Sec 56,Builder Floor,3,1558,3,1,Unfurnished,Ready to Move,New Booking,8,1,7480.02,11650000,116.5,23
+PROP_1449,8/13/2026,Bengaluru,Whitefield,Apartment,2,1040,2,2,Unfurnished,Ready to Move,Resale,7,0,11181.31,11630000,116.3,51
+PROP_1450,8/15/2026,Mumbai,Bandra,Apartment,1,731,1,1,Semi-Furnished,Under Construction,New Booking,0,2,15557.36,11370000,113.7,44
+PROP_1451,8/17/2026,Bengaluru,Hebbal,Apartment,2,1231,2,1,Fully Furnished,Ready to Move,New Booking,3,0,10329.89,12720000,127.2,32
+PROP_1452,8/19/2026,Pune,Hinjewadi,Villa,4,2689,4,0,Unfurnished,Under Construction,New Booking,0,1,7909.34,21270000,212.7,31
+PROP_1453,8/21/2026,Patna,Bailey Road,Builder Floor,4,2324,5,2,Semi-Furnished,Ready to Move,New Booking,3,0,5265.83,12240000,122.4,71
+PROP_1454,8/23/2026,Kolkata,Behala,Apartment,2,970,3,3,Unfurnished,Ready to Move,New Booking,10,1,6123.84,5940000,59.4,15
+PROP_1455,8/26/2026,Mumbai,Bandra,Apartment,2,838,2,2,Unfurnished,Ready to Move,Resale,20,1,15680.87,13140000,131.4,26
+PROP_1456,8/28/2026,Delhi NCR,Noida Sec 62,Apartment,2,957,2,3,Semi-Furnished,Ready to Move,Resale,1,2,8658.98,8290000,82.9,15
+PROP_1457,8/30/2026,Delhi NCR,Indirapuram,Apartment,1,515,1,2,Fully Furnished,Ready to Move,Resale,0,2,12940.97,6660000,66.6,34
+PROP_1458,9/1/2026,Pune,Baner,Apartment,2,925,2,0,Semi-Furnished,Ready to Move,New Booking,1,2,7915.12,7320000,73.2,38
+PROP_1459,9/3/2026,Kolkata,Rajarhat,Builder Floor,3,1977,3,2,Semi-Furnished,Ready to Move,New Booking,7,2,6459.39,12770000,127.7,33
+PROP_1460,9/5/2026,Pune,Viman Nagar,Apartment,3,1767,3,0,Semi-Furnished,Ready to Move,Resale,2,1,10140.75,17920000,179.2,39
+PROP_1461,9/7/2026,Delhi NCR,Dwarka,Apartment,1,740,1,1,Fully Furnished,Ready to Move,Resale,16,1,8970.7,6640000,66.4,35
+PROP_1462,9/9/2026,Pune,Baner,Apartment,2,1242,3,2,Semi-Furnished,Under Construction,New Booking,0,1,9372.8,11640000,116.4,24
+PROP_1463,9/12/2026,Bengaluru,Hebbal,Apartment,2,1053,2,2,Unfurnished,Ready to Move,New Booking,1,0,10049.51,10580000,105.8,114
+PROP_1464,9/14/2026,Bengaluru,Whitefield,Builder Floor,3,1642,3,0,Fully Furnished,Ready to Move,New Booking,0,2,6805.52,11170000,111.7,102
+PROP_1465,9/16/2026,Bengaluru,Whitefield,Apartment,2,1203,3,2,Semi-Furnished,Ready to Move,Resale,0,1,9334.31,11230000,112.3,23
+PROP_1466,9/18/2026,Bengaluru,Electronic City,Villa,3,2437,3,3,Semi-Furnished,Ready to Move,New Booking,5,1,10601.44,25840000,258.4,26
+PROP_1467,9/20/2026,Pune,Kothrud,Builder Floor,2,1317,2,2,Semi-Furnished,Under Construction,New Booking,0,1,6928.34,9120000,91.2,50
+PROP_1468,9/22/2026,Bengaluru,Hebbal,Villa,4,2960,5,1,Semi-Furnished,Ready to Move,Resale,,1,9816.32,29060000,290.6,7
+PROP_1469,9/24/2026,Mumbai,Thane,Apartment,3,1798,3,1,Semi-Furnished,Ready to Move,Resale,3,0,25713.16,46230000,462.3,27
+PROP_1470,9/27/2026,Patna,Bailey Road,Apartment,3,1790,3,1,Semi-Furnished,Ready to Move,Resale,4,1,4899.78,8770000,87.7,45
+PROP_1471,9/29/2026,Bengaluru,Yelahanka,Builder Floor,2,1275,2,3,Unfurnished,Ready to Move,Resale,4,1,10359.95,13210000,132.1,32
+PROP_1472,10/1/2026,Delhi NCR,Gurgaon Sec 56,Apartment,2,1207,3,0,Semi-Furnished,Ready to Move,Resale,0,1,9334.48,11270000,112.7,34
+PROP_1473,10/3/2026,Mumbai,Andheri West,Apartment,2,1216,2,3,Semi-Furnished,Ready to Move,Resale,0,2,27127.45,32990000,329.9,61
+PROP_1474,10/5/2026,Pune,Baner,Apartment,3,1751,3,0,Unfurnished,Ready to Move,New Booking,1,2,8455.49,14810000,148.1,46
+PROP_1475,10/7/2026,Delhi NCR,Dwarka,Apartment,3,1968,3,2,Semi-Furnished,Ready to Move,New Booking,8,1,7546.56,14850000,148.5,23
+PROP_1476,10/9/2026,Patna,Kankarbagh,Builder Floor,3,1711,3,1,Fully Furnished,Ready to Move,New Booking,2,1,7734.73,13230000,132.3,15
+PROP_1477,10/11/2026,Bengaluru,Indiranagar,Apartment,3,1636,3,2,Fully Furnished,Ready to Move,New Booking,2,1,12069.48,19750000,197.5,83
+PROP_1478,10/14/2026,Mumbai,Andheri West,Builder Floor,2,1115,2,2,Semi-Furnished,Ready to Move,New Booking,3,0,18192.72,20280000,202.8,76
+PROP_1479,10/16/2026,Kolkata,Rajarhat,Apartment,4,2440,4,2,Fully Furnished,Ready to Move,Resale,3,1,7537.22,18390000,183.9,8
+PROP_1480,10/18/2026,Delhi NCR,Noida Sec 62,Apartment,2,1382,3,2,Semi-Furnished,Under Construction,New Booking,0,2,8107.99,11210000,112.1,42
+PROP_1481,10/20/2026,Mumbai,Powai,Apartment,2,975,2,1,Semi-Furnished,Under Construction,New Booking,0,2,18315.34,17860000,178.6,94
+PROP_1482,10/22/2026,Kolkata,Salt Lake,Villa,4,2808,4,0,Fully Furnished,Ready to Move,New Booking,2,1,7565.8,21240000,212.4,14
+PROP_1483,10/24/2026,Hyderabad,Madhapur,Apartment,3,1517,3,0,Semi-Furnished,Ready to Move,Resale,0,0,6659.61,10100000,101,54
+PROP_1484,10/26/2026,Pune,Hinjewadi,Builder Floor,4,2342,3,1,Unfurnished,Under Construction,New Booking,0,1,8036.67,18820000,188.2,6
+PROP_1485,10/29/2026,Mumbai,Thane,Apartment,2,1074,2,0,Unfurnished,Ready to Move,Resale,2,1,27856.07,29920000,299.2,32
+PROP_1486,10/31/2026,Mumbai,Malad,Penthouse,4,3128,5,1,Semi-Furnished,Ready to Move,New Booking,7,1,24538.26,76760000,767.6,17
+PROP_1487,11/2/2026,Hyderabad,Gachibowli,Apartment,1,636,1,3,Semi-Furnished,Under Construction,New Booking,0,1,9308.79,5920000,59.2,40
+PROP_1488,11/4/2026,Pune,Kothrud,Apartment,2,1322,3,1,Unfurnished,Ready to Move,Resale,0,1,7868.5,10400000,104,47
+PROP_1489,11/6/2026,Pune,Baner,Apartment,2,1071,2,1,Fully Furnished,Ready to Move,New Booking,5,1,7798.02,8350000,83.5,11
+PROP_1490,11/8/2026,Bengaluru,Indiranagar,Apartment,2,1237,2,2,Fully Furnished,Ready to Move,Resale,1,2,12751.15,15770000,157.7,39
+PROP_1491,11/10/2026,Mumbai,Thane,Villa,5,3732,4,0,Semi-Furnished,Ready to Move,Resale,0,1,40990.51,152980000,1529.8,43
+PROP_1492,11/12/2026,Pune,Hinjewadi,Apartment,2,905,3,1,Semi-Furnished,Ready to Move,New Booking,0,1,8068.8,7300000,73,56
+PROP_1493,11/15/2026,Pune,Kothrud,Apartment,2,982,2,0,,Ready to Move,New Booking,0,1,9523.93,9350000,93.5,49
+PROP_1494,11/17/2026,Patna,Bailey Road,Apartment,1,473,1,2,Unfurnished,Ready to Move,Resale,1,1,5585.57,2640000,26.4,42
+PROP_1495,11/19/2026,Bengaluru,Indiranagar,Builder Floor,4,2247,4,1,Unfurnished,Ready to Move,Resale,2,2,7768.01,17450000,174.5,13
+PROP_1496,11/21/2026,Delhi NCR,Gurgaon Sec 56,Apartment,2,1104,2,1,Semi-Furnished,Ready to Move,Resale,2,1,10629.29,11730000,117.3,35
+PROP_1497,11/23/2026,Pune,Hinjewadi,Builder Floor,4,2235,5,3,Fully Furnished,Under Construction,New Booking,0,1,7891.98,17640000,176.4,23
+PROP_1498,11/25/2026,Hyderabad,Gachibowli,Builder Floor,2,1275,3,1,Unfurnished,Ready to Move,Resale,2,1,10063.12,12830000,128.3,58
+PROP_1499,11/27/2026,Kolkata,Salt Lake,Apartment,3,1669,3,1,Semi-Furnished,Ready to Move,New Booking,3,1,5589.51,9330000,93.3,81
+PROP_1500,11/30/2026,Hyderabad,Gachibowli,Apartment,2,1100,3,2,Semi-Furnished,Ready to Move,New Booking,2,1,6191.98,6810000,68.1,43
